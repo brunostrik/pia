@@ -1,4 +1,4 @@
-# LUSITANA — Assistente de Ciências offline (Windows · Linux · macOS)
+# VERNE — Assistente de Ciências offline (Windows · Linux · macOS)
 
 IA generativa local para estudantes de ciências, em português. Depois de
 instalada, **funciona totalmente isolada da internet**: nenhum componente faz
@@ -80,7 +80,7 @@ python scripts/setup_offline.py --baixar
 
 ## 1.5 Gerar o pacote autocontido para transferir
 ```bash
-python scripts/setup_offline.py --pacote ../lusitana-pacote
+python scripts/setup_offline.py --pacote ../verne-pacote
 ```
 Resultado: uma pasta (~2 GB) com código + pesos + índice, pronta para
 pendrive/rede. Se quiser incluir também o fallback PyTorch (mais pesado,
@@ -99,7 +99,7 @@ Requisitos do alvo: CPU x86-64 com AVX2 (qualquer processador de ~2013 pra cá)
 ou Apple Silicon; **4 GB de RAM**; 3 GB livres em disco. GPU não é usada nem
 necessária.
 
-1. Copie a pasta `lusitana-pacote` (pendrive, rede local etc.).
+1. Copie a pasta `verne-pacote` (pendrive, rede local etc.).
 2. Instale **offline** as dependências Python. Na máquina com internet, ANTES
    de gerar o pacote, você pode baixar as wheels:
    ```bash

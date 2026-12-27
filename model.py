@@ -1,5 +1,5 @@
 """
-Lusitano-700M — referência de arquitetura (PyTorch).
+Verne-700M — referência de arquitetura (PyTorch).
 
 Transformer decoder-only otimizado para inferência em CPU:
   * Grouped-Query Attention (GQA)  -> KV-cache 4x menor
@@ -24,7 +24,7 @@ import torch.nn.functional as F
 # Configuração
 # --------------------------------------------------------------------------
 @dataclass
-class LusitanoConfig:
+class VerneConfig:
     vocab_size: int = 32_000
     d_model: int = 1_536
     n_layers: int = 24
@@ -90,7 +90,7 @@ def apply_rope(q: torch.Tensor, k: torch.Tensor,
 class HybridAttention(nn.Module):
     """Attention com GQA + QK-Norm + máscara deslizante opcional (SWA)."""
 
-    def __init__(self, cfg: LusitanoConfig, layer_idx: int):
+    def __init__(self, cfg: VerneConfig, layer_idx: int):
         super().__init__()
         self.cfg = cfg
         self.layer_idx = layer_idx
@@ -142,7 +142,7 @@ class HybridAttention(nn.Module):
 class SwiGLU(nn.Module):
     """FFN com ativação GLU-SiLU (3 matrizes, sem viés)."""
 
-    def __init__(self, cfg: LusitanoConfig):
+    def __init__(self, cfg: VerneConfig):
         super().__init__()
         self.gate = nn.Linear(cfg.d_model, cfg.intermediate, bias=False)
         self.up = nn.Linear(cfg.d_model, cfg.intermediate, bias=False)
@@ -153,7 +153,7 @@ class SwiGLU(nn.Module):
 
 
 class TransformerBlock(nn.Module):
-    def __init__(self, cfg: LusitanoConfig, layer_idx: int):
+    def __init__(self, cfg: VerneConfig, layer_idx: int):
         super().__init__()
         self.attn_norm = RMSNorm(cfg.d_model, cfg.rms_norm_eps)
         self.attn = HybridAttention(cfg, layer_idx)
@@ -184,8 +184,8 @@ def make_swa_mask(T: int, window: int, kv_offset: int = 0,
 # --------------------------------------------------------------------------
 # Modelo completo
 # --------------------------------------------------------------------------
-class LusitanoForCausalLM(nn.Module):
-    def __init__(self, cfg: LusitanoConfig):
+class VerneForCausalLM(nn.Module):
+    def __init__(self, cfg: VerneConfig):
         super().__init__()
         self.cfg = cfg
         self.embed = nn.Embedding(cfg.vocab_size, cfg.d_model)
@@ -274,16 +274,16 @@ class LusitanoForCausalLM(nn.Module):
 
 if __name__ == "__main__":
     # Contagem analítica do modelo alvo (não instancia para economizar RAM)
-    full_cfg = LusitanoConfig()
-    m = LusitanoForCausalLM.__new__(LusitanoForCausalLM)
+    full_cfg = VerneConfig()
+    m = VerneForCausalLM.__new__(VerneForCausalLM)
     m.cfg = full_cfg
-    print(f"Parâmetros Lusitano-700M (analítico): {m.num_parameters()/1e6:.1f} M")
+    print(f"Parâmetros Verne-700M (analítico): {m.num_parameters()/1e6:.1f} M")
 
     # Smoke test com versão mini da MESMA arquitetura
-    cfg = LusitanoConfig(d_model=192, n_layers=4, n_heads=6, n_kv_heads=2,
+    cfg = VerneConfig(d_model=192, n_layers=4, n_heads=6, n_kv_heads=2,
                          intermediate=384, max_seq_len=256, swa_window=64,
                          vocab_size=5000)
-    model = LusitanoForCausalLM(cfg)
+    model = VerneForCausalLM(cfg)
     print(f"Mini instanciado: {sum(p.numel() for p in model.parameters())/1e6:.2f} M")
     x = torch.randint(0, cfg.vocab_size, (2, 128))
     y = model(x, labels=x)

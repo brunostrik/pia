@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================
-#  LUSITANA - iniciar chat no Linux/macOS
+#  VERNE - iniciar chat no Linux/macOS
 # ============================================================
 set -e
 cd "$(dirname "$0")/.."

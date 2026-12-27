@@ -1,4 +1,4 @@
-# Lusitana - dependencias (instalar numa maquina COM internet; depois e so copiar)
+# Verne - dependencias (instalar numa maquina COM internet; depois e so copiar)
 python>=3.10
 
 # --- nucleo (RAG + inferencia) ---

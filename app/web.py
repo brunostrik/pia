@@ -35,8 +35,8 @@ def build_ui():
         return answer
 
     theme = gr.themes.Soft(primary_hue="green")
-    with gr.Blocks(title="Lusitana - Ciencias", css=CSS, theme=theme) as ui:
-        gr.Markdown("# 🌿 Lusitana\nAssistente de ciências em português — roda 100% nesta máquina.")
+    with gr.Blocks(title="Verne - Ciencias", css=CSS, theme=theme) as ui:
+        gr.Markdown("# 🚀 Verne\nAssistente de ciências em português — roda 100% nesta máquina.")
         chatbot = gr.Chatbot(height=520, label="Conversa")
         box = gr.Textbox(placeholder="Ex.: O que é a fotossíntese?",
                          label="Sua pergunta", lines=2)

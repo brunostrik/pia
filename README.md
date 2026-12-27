@@ -1,4 +1,4 @@
-# Lusitano-700M — LLM pequeno para estudantes de ciências em português
+# Verne-700M — LLM pequeno para estudantes de ciências em português
 
 Objetivo: IA generativa de texto, **treinada do zero com arquitetura própria**, focada em
 perguntas/respostas de ciências em português, rodando **em CPU com 4 GB de RAM**.
@@ -15,7 +15,7 @@ perguntas/respostas de ciências em português, rodando **em CPU com 4 GB de RAM
 ```bash
 pip install torch
 python model.py
-# -> Parâmetros Lusitano-700M (analítico): ~644 M
+# -> Parâmetros Verne-700M (analítico): ~644 M
 # -> mini instância da mesma arquitetura: forward+loss+generate OK
 ```
 

@@ -23,8 +23,8 @@ os.makedirs(INDEX_DIR, exist_ok=True)
 
 # ------------------------------------------------------- modelo de linguagem
 # Base recomendada: Apache-2.0, forte em português, roda em CPU com 4 GB RAM.
-LLM_REPO = os.environ.get("LUSITANO_LLM", "Qwen/Qwen2.5-1.5B-Instruct-GGUF")
-LLM_FILE = os.environ.get("LUSITANO_LLM_FILE", "qwen2.5-1.5b-instruct-q4_k_m.gguf")
+LLM_REPO = os.environ.get("VERNE_LLM", "Qwen/Qwen2.5-1.5B-Instruct-GGUF")
+LLM_FILE = os.environ.get("VERNE_LLM_FILE", "qwen2.5-1.5b-instruct-q4_k_m.gguf")
 LLM_PATH = MODELS_DIR / LLM_FILE
 
 # Alternativa (se preferir rodar via transformers/pytorch em vez de llama.cpp):
@@ -49,7 +49,7 @@ CHUNK_SIZE = 420        # caracteres por trecho (~100-130 tokens PT)
 CHUNK_OVERLAP = 60      # sobreposição entre trechos vizinhos
 
 # ------------------------------------------------------------ persona docente
-SYSTEM_PROMPT = """Você é a Lusitana, uma assistente de IA que explica ciências \
+SYSTEM_PROMPT = """Você é a Verne, uma assistente de IA que explica ciências \
 (biologia, física, química, matemática, astronomia, geologia e ecologia) para \
 estudantes de língua portuguesa, com linguagem clara, correta e didática.
 

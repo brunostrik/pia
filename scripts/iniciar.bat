@@ -1,6 +1,6 @@
 @echo off
 rem ============================================================
-rem  LUSITANA - iniciar chat no Windows (duplo clique)
+rem  VERNE - iniciar chat no Windows (duplo clique)
 rem ============================================================
 cd /d "%~dp0\.."
 where python >nul 2>nul || (echo Python nao encontrado. Instale python.org & pause & exit /b 1)

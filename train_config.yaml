@@ -1,4 +1,4 @@
-# Lusitano-700M — hiperparâmetros de treinamento
+# Verne-700M — hiperparâmetros de treinamento
 # Uso: python train.py --config train_config.yaml --stage pretrain|sft|dpo
 
 model:
@@ -16,7 +16,7 @@ model:
 
 tokenizer:
   type: sentencepiece_unigram
-  model_name: lusitano_spm_32k
+  model_name: verne_spm_32k
   corpus: data/tokenizer_corpus.txt   # amostra de ~10 GB do corpus final
   character_coverage: 1.0             # PT usa acentos; cobrir tudo
   byte_fallback: true                 # OOV / números incomuns

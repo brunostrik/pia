@@ -62,7 +62,7 @@ Baixe os GGUF já prontos: `bartowski/Qwen2.5-1.5B-Instruct-GGUF` ou
   profundidade adaptativos) implementada na camada de orquestração.
 - Avaliação própria: banco de 500+ perguntas de ciências com rubrica de correção
   (posso gerar a estrutura em `eval/`).
-- A arquitetura Lusitano descrita em `ARQUITETURA.md` vira trilha de longo prazo:
+- A arquitetura Verne descrita em `ARQUITETURA.md` vira trilha de longo prazo:
   quando houver verba de GPU, faz-se continued pretraining na SmolLM2-1.7B-base
   com corpus PT pesado — mesma família de decisões de design.
 

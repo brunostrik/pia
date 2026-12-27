@@ -1,4 +1,4 @@
-# Lusitano-700M — Arquitetura de LLM Pequeno para Português (CPU-only, 4 GB RAM)
+# Verne-700M — Arquitetura de LLM Pequeno para Português (CPU-only, 4 GB RAM)
 
 > Documento de arquitetura + esqueleto de código de referência.
 > Alvo: assistente de perguntas e respostas para estudantes de ciências,
@@ -21,7 +21,7 @@
 | Conhecimento científico | **RAG opcional com banco vetorial quantizado** (não dentro dos pesos) | Modelo de 0,7B alucina fatos científicos; RAG com textos didáticos licenciados corrige isso com +~200 MB de RAM. |
 | Alinhamento | SFT → **DPO** (sem PPO) | DPO não precisa de reward model nem rollout; treinável offline em uma GPU alugada, barato. |
 
-## 2. Especificação do modelo (Lusitano-700M)
+## 2. Especificação do modelo (Verne-700M)
 
 ```
 d_model            : 1536

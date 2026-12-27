@@ -17,7 +17,7 @@ import config  # noqa: E402
 
 BANNER = r"""
 =========================================================
-  LUSITANA  -  assistente de ciencias em portugues
+  VERNE  -  assistente de ciencias em portugues
   100%% local: nenhum acesso a internet sera feito.
   Backend: llama.cpp/GGUF ou PyTorch (CPU).
 =========================================================
@@ -72,14 +72,14 @@ def main() -> int:
             print("\n".join(" - " + s for s in last_sources) or "(nenhuma fonte no ultimo RAG)")
             continue
 
-        print("Lusitana: pensando...", flush=True)
+        print("Verne: pensando...", flush=True)
         try:
             answer, sources = bot.ask(q, history)
         except Exception as e:
             print(f"(erro ao gerar: {type(e).__name__}: {e})")
             continue
         last_sources = sources
-        print("\nLusitana:\n" + answer)
+        print("\nVerne:\n" + answer)
         if sources:
             print("\n(fontes locais: " + ", ".join(sources) + ")")
         history.append({"role": "user", "content": q})
