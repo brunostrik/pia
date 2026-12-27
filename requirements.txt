@@ -1,0 +1,23 @@
+# ---- Treinamento (máquina com GPU) ----
+torch>=2.4
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+sentencepiece>=0.2.0
+tokenizers>=0.19
+safetensors>=0.4
+numpy>=1.26
+scipy>=1.12
+wandb>=0.17
+tqdm
+pyyaml
+# triton é instalado junto com torch em Linux/CUDA
+
+# ---- Utilidades de dados ----
+zstandard            # leitura de dumps .zst (OSCAR/CommonCrawl)
+datasketch           # MinHash dedup
+fasttext-wheel       # classificador de idioma no filtro de corpus
+
+# ---- Export / inferência ----
+# gguf>=0.10         # descomente para converter checkpoints -> GGUF
+# llama.cpp é build C++ separado: https://github.com/ggml-org/llama.cpp
