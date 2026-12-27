@@ -1,0 +1,25 @@
+# Fotossíntese
+
+A fotossíntese é o processo pelo qual plantas, algas e cianobactérias convertem
+luz solar, gás carbônico (CO2) e água (H2O) em glicose (C6H12O6) e oxigênio (O2).
+A equação geral simplificada é: 6 CO2 + 6 H2O + luz -> C6H12O6 + 6 O2.
+
+O processo ocorre nos cloroplastos, organelas que contêm a clorofila, o pigmento
+verde que absorve principalmente a luz azul e a vermelha do espectro visível.
+
+A fotossíntese tem duas etapas. A fase clara (ou fotoquímica) ocorre na membrana
+dos tilacoides: a luz arranca elétrons da clorofila, a água é quebrada
+(fotólise) liberando O2, e são produzidos ATP e NADPH. A fase escura (ciclo de
+Calvin) ocorre no estroma e usa o ATP e o NADPH para fixar o carbono do CO2 em
+açúcares, sem necessidade direta de luz.
+
+Fatores que limitam a fotossíntese: intensidade luminosa, concentração de CO2,
+temperatura e disponibilidade de água. Cada fator tem um ponto de saturação.
+
+Importância ecológica: a fotossíntese é a base das cadeias alimentares e é
+responsável por quase todo o oxigênio da atmosfera terrestre. Ela também retira
+CO2 da atmosfera, papel central no ciclo do carbono e no clima.
+
+Respiração celular é o processo inverso em termos líquidos: a glicose é oxidada
+com O2 para liberar energia (ATP), produzindo CO2 e H2O. As plantas fazem os
+dois processos ao mesmo tempo; durante o dia a fotossíntese supera a respiração.

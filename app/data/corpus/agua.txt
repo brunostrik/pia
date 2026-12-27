@@ -1,0 +1,25 @@
+# Água: propriedades e importância
+
+A molécula de água (H2O) tem um átomo de oxigênio ligado a dois de hidrogênio em
+geometria angular. O oxigênio atrai mais os elétrons, criando polos: lado do
+oxigênio levemente negativo, lado dos hidrogênios levemente positivo. Isso faz da
+água uma molécula polar.
+
+Polaridade explica as propriedades especiais: coesão (moléculas de água se atraem
+entre si, formando gotas e permitindo a subida da seiva nas plantas), adesão
+(águe adere a outras superfícies), tensão superficial alta e capilaridade.
+
+Pontos de mudança de estado à pressão normal (1 atm): a água congela a 0 graus
+Celsius, ferve a 100 graus Celsius e atinge densidade máxima a 4 graus Celsius.
+O gelo é menos denso que a água líquida por causa da estrutura hexagonal dos
+cristais de gelo — por isso o gelo flutua e lagunas congelam de cima para baixo,
+protegendo a vida aquática.
+
+Calor específico alto: a água precisa absorver muito calor para esquentar pouco.
+Isso regula o clima dos litorais e permite aos organismos usar água para
+termorregulação. Solvente universal: dissolve sais, açúcares e muitas substâncias
+polares, sendo o meio das reações bioquímicas.
+
+Ciclo da água: evaporação (dos oceanos e solos), transpiração dos seres vivos,
+condensação (nuvens), precipitação (chuva, neve), infiltração no solo e escoamento
+de volta aos rios e mares. Energia solar e gravidade movem o ciclo.

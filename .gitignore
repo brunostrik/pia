@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+
+# app
+models/
+app/data/index/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,23 @@
+# A célula
+
+A célula é a menor unidade viva. Existem dois tipos fundamentais: procariontes
+(bactérias e arqueias, sem núcleo organizado) e eucariontes (animais, plantas,
+fungos e protistas, com núcleo verdadeiro).
+
+Organelas eucariontes e suas funções: o núcleo guarda o DNA; os ribossomos
+fabricam proteínas; as mitocôndrias produzem energia (ATP) pela respiração
+celular; os cloroplastos fazem fotossíntese (só em plantas e algas); o complexo
+de Golgi empacota e distribui moléculas; o retículo endoplasmático transporta
+substâncias; os lisossomos digerem materiais (principalmente em células animais).
+
+Diferenças clássicas entre célula animal e vegetal: a vegetal possui parede
+celulósica, cloroplastos e um grande vacúolo central; a animal não possui essas
+estruturas e pode ter centríolos e lisossomos mais numerosos.
+
+Membrana plasmática: feita de uma bicamada fosfolipídica com proteínas, é
+seletivamente permeável. Transporte passivo (difusão e osmose) não gasta energia;
+transporte ativo (como a bomba de sódio-potássio) gasta ATP.
+
+Divisão celular: a mitose gera duas células idênticas para crescimento e
+reparação; a meiose gera quatro células com metade dos cromossomos, formando
+gametas (espermatozoides e óvulos) para a reprodução sexuada.

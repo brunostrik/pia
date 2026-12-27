@@ -1,0 +1,26 @@
+# Tabela periódica e ligações químicas
+
+A tabela periódica organiza os elementos químicos em ordem crescente de número
+atômico (quantidade de prótons). Linhas horizontais são períodos (indicam o número
+de camadas eletrônicas); colunas verticais são grupos ou famílias (elementos da
+mesma família têm propriedades parecidas porque têm o mesmo número de elétrons na
+camada de valência).
+
+Famílias importantes: grupo 1, metais alcalinos (lítio, sódio, potássio), muito
+reativos; grupo 17, halogênios (flúor, cloro, bromo), não metais reativos;
+grupo 18, gases nobres (hélio, neônio, argônio), estáveis e pouco reativos.
+
+Ligação iônica: um metal doa elétron(s) a um ametal, formando íons de cargas
+opostas que se atraem. Exemplo clássico: cloreto de sódio, NaCl — o sódio vira
+Na+ e o cloro vira Cl-.
+
+Ligação covalente: dois ametais compartilham pares de elétrons. Exemplos: H2O
+(compartilhamento simples) e O2 (dupla ligação). Pode ser polar (água) ou apolar
+(gás oxigênio).
+
+Ligação metálica: cátions do metal mergulhados num "mar" de elétrons livres, o
+que explica condutividade elétrica e térmica, maleabilidade e brilho dos metais.
+
+Reações químicas conservam a massa (Lavoisier): o total de átomos de cada
+elemento é o mesmo nos reagentes e nos produtos — por isso equações precisam ser
+balanceadas. Combustão do metano: CH4 + 2 O2 -> CO2 + 2 H2O.

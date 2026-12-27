@@ -1,0 +1,16 @@
+# Verne - dependencias (instalar numa maquina COM internet; depois e so copiar)
+python>=3.10
+
+# --- nucleo (RAG + inferencia) ---
+numpy>=1.26
+torch>=2.4            # backend PyTorch (fallback) + motor dos embeddings
+transformers>=4.44    # pipeline text-generation (fallback sem llama.cpp)
+sentence-transformers>=3.0   # embeddings multilingual-e5-small
+huggingface-hub>=0.24        # usado apenas no scripts/setup_offline.py (download)
+
+# --- backend preferido: GGUF, leve e rapido em CPU ---
+# Requer compilador C na maquina de instalacao (ver INSTRUCOES.md).
+llama-cpp-python>=0.2.90 ; platform_system != "never"
+
+# --- interface web local opcional (a de terminal nao precisa disto) ---
+gradio>=4.44
