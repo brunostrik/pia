@@ -29,3 +29,5 @@ python model.py
 - **Produto**: RAG leve com material didático licenciado para reduzir alucinação científica.
 
 Veja `ARQUITETURA.md` para a justificativa completa e os riscos/mitigações.
+
+- `BASES_EXISTENTES.md` — bases prontas (Apache-2.0) + RAG + ajuste sem GPU
