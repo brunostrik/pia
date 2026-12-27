@@ -1,0 +1,25 @@
+# Leis de Newton
+
+Primeira lei (inércia): um corpo tende a manter seu estado de repouso ou de
+movimento retilíneo uniforme enquanto nenhuma força resultante agir sobre ele.
+Exemplo cotidiano: quando o ônibus freia, os passageiros são lançados para frente.
+
+Segunda lei (princípio fundamental da dinâmica): a força resultante aplicada a
+um corpo é igual à massa vezes a aceleração, F = m . a. Força se mede em newtons
+(N), massa em quilogramas (kg) e aceleração em metros por segundo ao quadrado.
+Exemplo: para acelerar um carrinho de 2 kg a 3 m/s2, a força resultante deve ser
+F = 2 x 3 = 6 N.
+
+Terceira lei (ação e reação): quando um corpo exerce uma força sobre outro, o
+segundo exerce sobre o primeiro uma força de mesma intensidade, mesma direção e
+sentido oposto. Importante: ação e reação atuam em corpos diferentes, por isso
+não se cancelam. É assim que o foguete avança: empurra os gases para trás e os
+gases empurram o foguete para frente.
+
+Peso é a força gravitacional sobre um corpo: P = m . g, onde g vale
+aproximadamente 9,8 m/s2 na superfície da Terra. Massa não muda; peso depende da
+gravidade local — na Lua, g é cerca de 1/6 do valor terrestre.
+
+Atrito é uma força que se opõe ao movimento relativo entre superfícies. Pode ser
+útil (permitir caminhar, frear carros) ou indesejado (desgaste, perda de energia
+em forma de calor).

@@ -31,3 +31,26 @@ python model.py
 Veja `ARQUITETURA.md` para a justificativa completa e os riscos/mitigações.
 
 - `BASES_EXISTENTES.md` — bases prontas (Apache-2.0) + RAG + ajuste sem GPU
+
+
+---
+
+## 🆕 Implementação: assistente offline (sem necessidade de treinar)
+
+Pasta `app/` + `scripts/`: chat em português para estudantes de ciências,
+base Qwen2.5-1.5B-Instruct (Apache-2.0) + RAG local, rodando 100% em CPU com
+4 GB de RAM e **totalmente isolado da internet após a instalação**.
+
+```bash
+# numa máquina COM internet (uma vez só):
+pip install -r requirements-app.txt
+python scripts/setup_offline.py --baixar          # baixa pesos + indexa corpus
+python scripts/setup_offline.py --pacote ../pacote  # gera pasta p/ copiar
+
+# na máquina do aluno (SEM internet):
+python scripts/setup_offline.py --verificar
+python app/interface.py                           # chat no terminal
+python app/web.py                                 # ou chat no navegador (localhost)
+```
+
+Instalação detalhada por sistema operacional: **`INSTRUCOES.md`**.
